@@ -1,0 +1,16 @@
+product_id,product_name,product_line,unit_price_usd,is_recurring,unit_cost_usd,list_margin_pct
+P01,Liquid Chromatography (LC) System,Instruments,60000,False,33000.0,45.0
+P02,Gas Chromatography (GC) System,Instruments,45000,False,24750.0,45.0
+P03,LC/MS Mass Spectrometer,Instruments,250000,False,125000.0,50.0
+P04,ICP-MS Spectrometer,Instruments,180000,False,90000.0,50.0
+P05,UV-Vis Spectrophotometer,Instruments,15000,False,9000.0,40.0
+P06,LC Columns,Consumables,600,True,180.0,70.0
+P07,GC Columns,Consumables,500,True,150.0,70.0
+P08,Vials & Caps (pack),Consumables,120,True,42.0,65.0
+P09,Sample Prep Kit,Consumables,350,True,122.5,65.0
+P10,Lab Software Licence,Software,8000,True,960.0,88.0
+P11,Annual Service Contract,Services,9000,True,3150.0,65.0
+P12,Instrument Repair,Services,2500,False,1375.0,45.0
+P13,Lab Staff Training,Services,1500,False,675.0,55.0
+P14,Pathology Reagent Kit,Diagnostics & Genomics,900,True,360.0,60.0
+P15,Genomics Sequencing Kit,Diagnostics & Genomics,2200,True,990.0,55.0

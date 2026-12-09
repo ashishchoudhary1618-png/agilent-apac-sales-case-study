@@ -1,0 +1,501 @@
+customer_id,customer_name,industry,postal_code,city,country,territory_id,latitude,longitude,account_owner_rep_id,usual_sales_channel,potential_annual_spend_usd
+C0001,Bangkok Clinical Lab 1,Clinical & Diagnostics,10201,Bangkok,Thailand,T6,13.9,100.6391,R18,Distributor,61130
+C0002,New Delhi Food Lab 2,Food & Environmental Testing,110002,New Delhi,India,T1,28.7366,77.0865,R02,Distributor,62481
+C0003,Singapore Pharma Lab 3,Pharma & Biopharma,138005,Singapore,Singapore,T6,1.3935,103.8707,R17,eCommerce,506647
+C0004,Kuala Lumpur CRO Lab 4,CRO / CDMO,50004,Kuala Lumpur,Malaysia,T6,3.2645,101.651,R18,Distributor,353982
+C0005,Osaka Pharma Lab 5,Pharma & Biopharma,530004,Osaka,Japan,T3,34.8125,135.4219,R11,Direct,290786
+C0006,Hyderabad Pharma Lab 6,Pharma & Biopharma,500004,Hyderabad,India,T1,17.254,78.6321,R01,Direct,270699
+C0007,Bengaluru Chemical Lab 7,Chemical & Energy,560003,Bengaluru,India,T1,12.85,77.5778,R03,Distributor,211146
+C0008,Pune Pharma Lab 8,Pharma & Biopharma,411001,Pune,India,T1,18.4066,73.8586,R01,Distributor,376374
+C0009,Singapore Pharma Lab 9,Pharma & Biopharma,138002,Singapore,Singapore,T6,1.2796,103.7432,R17,Direct,595143
+C0010,Beijing Academic Lab 10,Academic & Government,100005,Beijing,China,T2,39.7594,116.4509,R04,Distributor,105565
+C0011,Pune Academic Lab 11,Academic & Government,411005,Pune,India,T1,18.6609,73.9425,R01,Direct,92525
+C0012,Sydney Academic Lab 12,Academic & Government,2001,Sydney,Australia,T5,-33.986,151.3374,R14,Direct,191727
+C0013,New Delhi Pharma Lab 13,Pharma & Biopharma,110005,New Delhi,India,T1,28.636,77.3496,R02,eCommerce,579336
+C0014,Kuala Lumpur Academic Lab 14,Academic & Government,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R16,Distributor,164122
+C0015,Taipei Chemical Lab 15,Chemical & Energy,100001,Taipei,Taiwan,T2,25.017,121.4855,R04,Direct,206471
+C0016,Beijing Chemical Lab 16,Chemical & Energy,100004,Beijing,China,T2,39.7833,116.3918,R07,Direct,184035
+C0017,Mumbai Pharma Lab 17,Pharma & Biopharma,400004,Mumbai,India,T1,19.099,72.8456,R03,Distributor,308781
+C0018,Osaka Food Lab 18,Food & Environmental Testing,530004,Osaka,Japan,T3,34.8125,135.4219,R10,Direct,123986
+C0019,Hyderabad Academic Lab 19,Academic & Government,500004,Hyderabad,India,T1,17.254,78.6321,R01,eCommerce,167417
+C0020,Seoul Pharma Lab 20,Pharma & Biopharma,040001,Seoul,South Korea,T4,37.4926,127.0316,R13,Distributor,596010
+C0021,New Delhi Food Lab 21,Food & Environmental Testing,110003,New Delhi,India,T1,28.6163,77.3484,R01,Direct,111852
+C0022,Kuala Lumpur Pharma Lab 22,Pharma & Biopharma,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R18,Distributor,629268
+C0023,Pune Pharma Lab 23,Pharma & Biopharma,411005,Pune,India,T1,18.6609,73.9425,R02,Direct,564116
+C0024,New Delhi Academic Lab 24,Academic & Government,110005,New Delhi,India,T1,28.636,77.3496,R01,Direct,162254
+C0025,Osaka Food Lab 25,Food & Environmental Testing,530005,Osaka,Japan,T3,34.6993,135.4843,R11,Direct,66574
+C0026,Mumbai Pharma Lab 26,Pharma & Biopharma,400005,Mumbai,India,T1,18.9593,72.9353,R03,Distributor,223233
+C0027,Auckland Chemical Lab 27,Chemical & Energy,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R14,Direct,96672
+C0028,Singapore Pharma Lab 28,Pharma & Biopharma,138002,Singapore,Singapore,T6,1.2796,103.7432,R16,Distributor,402471
+C0029,Kuala Lumpur Clinical Lab 29,Clinical & Diagnostics,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R16,Direct,118233
+C0030,Ho Chi Minh City CRO Lab 30,CRO / CDMO,70001,Ho Chi Minh City,Vietnam,T6,10.8713,106.5876,R17,Direct,250302
+C0031,Shanghai Pharma Lab 31,Pharma & Biopharma,200004,Shanghai,China,T2,31.1776,121.5389,R07,Distributor,451579
+C0032,New Delhi CRO Lab 32,CRO / CDMO,110002,New Delhi,India,T1,28.7366,77.0865,R02,Distributor,187566
+C0033,Taipei Academic Lab 33,Academic & Government,100002,Taipei,Taiwan,T2,25.1478,121.5818,R05,Direct,65773
+C0034,Hyderabad Pharma Lab 34,Pharma & Biopharma,500004,Hyderabad,India,T1,17.254,78.6321,R03,Direct,364913
+C0035,Osaka CRO Lab 35,CRO / CDMO,530001,Osaka,Japan,T3,34.7537,135.3944,R10,Direct,401393
+C0036,Auckland Pharma Lab 36,Pharma & Biopharma,1003,Auckland,New Zealand,T5,-36.9327,174.8237,R15,Direct,582335
+C0037,Seoul CRO Lab 37,CRO / CDMO,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,Distributor,338697
+C0038,New Delhi Food Lab 38,Food & Environmental Testing,110002,New Delhi,India,T1,28.7366,77.0865,R03,Direct,123355
+C0039,Incheon Clinical Lab 39,Clinical & Diagnostics,220003,Incheon,South Korea,T4,37.4146,126.5889,R13,Direct,109444
+C0040,Pune Academic Lab 40,Academic & Government,411003,Pune,India,T1,18.5688,73.8035,R02,Direct,142149
+C0041,Bangkok Food Lab 41,Food & Environmental Testing,10205,Bangkok,Thailand,T6,13.889,100.3711,R17,Distributor,129107
+C0042,Incheon Chemical Lab 42,Chemical & Energy,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Direct,200809
+C0043,Beijing Academic Lab 43,Academic & Government,100002,Beijing,China,T2,39.9665,116.3308,R04,Direct,165600
+C0044,Ahmedabad Food Lab 44,Food & Environmental Testing,380003,Ahmedabad,India,T1,23.1017,72.4796,R01,eCommerce,116400
+C0045,Tokyo Pharma Lab 45,Pharma & Biopharma,100004,Tokyo,Japan,T3,35.7409,139.6491,R11,Direct,294751
+C0046,Mumbai CRO Lab 46,CRO / CDMO,400001,Mumbai,India,T1,19.0447,73.025,R01,Distributor,358631
+C0047,Pune Academic Lab 47,Academic & Government,411001,Pune,India,T1,18.4066,73.8586,R03,Direct,111725
+C0048,Beijing Pharma Lab 48,Pharma & Biopharma,100004,Beijing,China,T2,39.7833,116.3918,R06,Distributor,456833
+C0049,Shenzhen CRO Lab 49,CRO / CDMO,518001,Shenzhen,China,T2,22.559,114.1187,R07,Distributor,422027
+C0050,Melbourne Academic Lab 50,Academic & Government,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,Direct,149071
+C0051,Seoul Clinical Lab 51,Clinical & Diagnostics,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,133297
+C0052,Beijing Food Lab 52,Food & Environmental Testing,100005,Beijing,China,T2,39.7594,116.4509,R06,Distributor,62871
+C0053,Taipei Chemical Lab 53,Chemical & Energy,100002,Taipei,Taiwan,T2,25.1478,121.5818,R07,Distributor,159632
+C0054,Osaka Clinical Lab 54,Clinical & Diagnostics,530003,Osaka,Japan,T3,34.6633,135.3599,R10,Direct,115888
+C0055,Tokyo Food Lab 55,Food & Environmental Testing,100005,Tokyo,Japan,T3,35.8187,139.6155,R11,Direct,126965
+C0056,Tokyo Academic Lab 56,Academic & Government,100005,Tokyo,Japan,T3,35.8187,139.6155,R10,Direct,113822
+C0057,Shenzhen Academic Lab 57,Academic & Government,518001,Shenzhen,China,T2,22.559,114.1187,R04,Direct,92934
+C0058,Shenzhen Clinical Lab 58,Clinical & Diagnostics,518002,Shenzhen,China,T2,22.4648,114.0331,R06,Direct,101041
+C0059,Tokyo Pharma Lab 59,Pharma & Biopharma,100004,Tokyo,Japan,T3,35.7409,139.6491,R10,eCommerce,268728
+C0060,Ho Chi Minh City Pharma Lab 60,Pharma & Biopharma,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R16,Distributor,608698
+C0061,Mumbai Food Lab 61,Food & Environmental Testing,400004,Mumbai,India,T1,19.099,72.8456,R01,Direct,50003
+C0062,Ho Chi Minh City Pharma Lab 62,Pharma & Biopharma,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R16,Distributor,218294
+C0063,Seoul Pharma Lab 63,Pharma & Biopharma,040003,Seoul,South Korea,T4,37.5303,127.0197,R12,Direct,523120
+C0064,Bengaluru Academic Lab 64,Academic & Government,560005,Bengaluru,India,T1,13.111,77.6897,R03,eCommerce,170269
+C0065,Mumbai CRO Lab 65,CRO / CDMO,400005,Mumbai,India,T1,18.9593,72.9353,R03,Direct,191891
+C0066,Auckland Academic Lab 66,Academic & Government,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R15,Direct,128888
+C0067,Kuala Lumpur Food Lab 67,Food & Environmental Testing,50004,Kuala Lumpur,Malaysia,T6,3.2645,101.651,R18,Distributor,148623
+C0068,Seoul Chemical Lab 68,Chemical & Energy,040001,Seoul,South Korea,T4,37.4926,127.0316,R13,eCommerce,125058
+C0069,Auckland Food Lab 69,Food & Environmental Testing,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R14,Direct,118747
+C0070,Taipei Academic Lab 70,Academic & Government,100001,Taipei,Taiwan,T2,25.017,121.4855,R04,eCommerce,147225
+C0071,New Delhi CRO Lab 71,CRO / CDMO,110004,New Delhi,India,T1,28.5766,77.1414,R01,eCommerce,463960
+C0072,Ho Chi Minh City Academic Lab 72,Academic & Government,70004,Ho Chi Minh City,Vietnam,T6,10.8358,106.569,R17,Direct,96166
+C0073,Tokyo Academic Lab 73,Academic & Government,100004,Tokyo,Japan,T3,35.7409,139.6491,R10,eCommerce,81343
+C0074,New Delhi Academic Lab 74,Academic & Government,110005,New Delhi,India,T1,28.636,77.3496,R03,Distributor,166339
+C0075,Kuala Lumpur Academic Lab 75,Academic & Government,50004,Kuala Lumpur,Malaysia,T6,3.2645,101.651,R16,Direct,153380
+C0076,Sydney Pharma Lab 76,Pharma & Biopharma,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,397594
+C0077,Ho Chi Minh City Pharma Lab 77,Pharma & Biopharma,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,Direct,343514
+C0078,Beijing Clinical Lab 78,Clinical & Diagnostics,100005,Beijing,China,T2,39.7594,116.4509,R07,Direct,123770
+C0079,Shanghai Clinical Lab 79,Clinical & Diagnostics,200003,Shanghai,China,T2,31.1086,121.4312,R06,Direct,47162
+C0080,Singapore Pharma Lab 80,Pharma & Biopharma,138002,Singapore,Singapore,T6,1.2796,103.7432,R16,Direct,224511
+C0081,Kuala Lumpur Food Lab 81,Food & Environmental Testing,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R16,eCommerce,128227
+C0082,Seoul Academic Lab 82,Academic & Government,040003,Seoul,South Korea,T4,37.5303,127.0197,R12,Direct,174342
+C0083,Ho Chi Minh City Pharma Lab 83,Pharma & Biopharma,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R16,Direct,585936
+C0084,Bangkok Academic Lab 84,Academic & Government,10202,Bangkok,Thailand,T6,13.6326,100.4417,R17,Distributor,154422
+C0085,New Delhi Food Lab 85,Food & Environmental Testing,110005,New Delhi,India,T1,28.636,77.3496,R01,Distributor,87763
+C0086,Tokyo Pharma Lab 86,Pharma & Biopharma,100003,Tokyo,Japan,T3,35.5805,139.6056,R11,Direct,242948
+C0087,Incheon CRO Lab 87,CRO / CDMO,220004,Incheon,South Korea,T4,37.5173,126.676,R12,Direct,415813
+C0088,Osaka CRO Lab 88,CRO / CDMO,530002,Osaka,Japan,T3,34.5511,135.5329,R10,eCommerce,213474
+C0089,Mumbai Pharma Lab 89,Pharma & Biopharma,400004,Mumbai,India,T1,19.099,72.8456,R03,eCommerce,512585
+C0090,Shanghai Clinical Lab 90,Clinical & Diagnostics,200003,Shanghai,China,T2,31.1086,121.4312,R05,eCommerce,49936
+C0091,Taipei Academic Lab 91,Academic & Government,100005,Taipei,Taiwan,T2,25.1382,121.4221,R06,Direct,116435
+C0092,Taipei Food Lab 92,Food & Environmental Testing,100005,Taipei,Taiwan,T2,25.1382,121.4221,R06,Direct,146183
+C0093,Ho Chi Minh City Pharma Lab 93,Pharma & Biopharma,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R18,Direct,332517
+C0094,Kuala Lumpur Pharma Lab 94,Pharma & Biopharma,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R17,Distributor,266620
+C0095,Shenzhen Academic Lab 95,Academic & Government,518004,Shenzhen,China,T2,22.4769,113.9584,R07,Direct,135083
+C0096,Ho Chi Minh City Pharma Lab 96,Pharma & Biopharma,70004,Ho Chi Minh City,Vietnam,T6,10.8358,106.569,R18,Distributor,562787
+C0097,Seoul Clinical Lab 97,Clinical & Diagnostics,040004,Seoul,South Korea,T4,37.5396,127.0749,R12,Direct,85959
+C0098,Pune Academic Lab 98,Academic & Government,411001,Pune,India,T1,18.4066,73.8586,R01,Direct,85718
+C0099,Taipei Pharma Lab 99,Pharma & Biopharma,100001,Taipei,Taiwan,T2,25.017,121.4855,R05,Distributor,590839
+C0100,Auckland Clinical Lab 100,Clinical & Diagnostics,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R14,Direct,136154
+C0101,Beijing Food Lab 101,Food & Environmental Testing,100004,Beijing,China,T2,39.7833,116.3918,R07,Direct,64847
+C0102,Kuala Lumpur Pharma Lab 102,Pharma & Biopharma,50001,Kuala Lumpur,Malaysia,T6,3.0486,101.7567,R18,Distributor,307200
+C0103,Bangkok Academic Lab 103,Academic & Government,10205,Bangkok,Thailand,T6,13.889,100.3711,R17,Distributor,101703
+C0104,Bengaluru Clinical Lab 104,Clinical & Diagnostics,560005,Bengaluru,India,T1,13.111,77.6897,R03,Direct,56994
+C0105,Hyderabad Clinical Lab 105,Clinical & Diagnostics,500004,Hyderabad,India,T1,17.254,78.6321,R02,Direct,50182
+C0106,Shenzhen Clinical Lab 106,Clinical & Diagnostics,518004,Shenzhen,China,T2,22.4769,113.9584,R04,Direct,57519
+C0107,Tokyo Clinical Lab 107,Clinical & Diagnostics,100002,Tokyo,Japan,T3,35.566,139.6413,R09,Direct,117537
+C0108,Auckland Pharma Lab 108,Pharma & Biopharma,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R14,Direct,532641
+C0109,Seoul Pharma Lab 109,Pharma & Biopharma,040001,Seoul,South Korea,T4,37.4926,127.0316,R13,Distributor,318953
+C0110,Sydney Chemical Lab 110,Chemical & Energy,2004,Sydney,Australia,T5,-33.9418,151.3589,R15,Direct,192925
+C0111,Auckland Food Lab 111,Food & Environmental Testing,1001,Auckland,New Zealand,T5,-36.9985,174.6582,R15,Direct,65454
+C0112,Singapore CRO Lab 112,CRO / CDMO,138002,Singapore,Singapore,T6,1.2796,103.7432,R17,Direct,190564
+C0113,Auckland CRO Lab 113,CRO / CDMO,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R15,Direct,289981
+C0114,Beijing Clinical Lab 114,Clinical & Diagnostics,100001,Beijing,China,T2,39.7859,116.474,R05,Distributor,78080
+C0115,Beijing Pharma Lab 115,Pharma & Biopharma,100005,Beijing,China,T2,39.7594,116.4509,R07,Direct,416637
+C0116,Shanghai CRO Lab 116,CRO / CDMO,200004,Shanghai,China,T2,31.1776,121.5389,R04,Distributor,253139
+C0117,Shanghai Food Lab 117,Food & Environmental Testing,200004,Shanghai,China,T2,31.1776,121.5389,R07,Distributor,95667
+C0118,Osaka Academic Lab 118,Academic & Government,530004,Osaka,Japan,T3,34.8125,135.4219,R09,Direct,129624
+C0119,Taipei Academic Lab 119,Academic & Government,100001,Taipei,Taiwan,T2,25.017,121.4855,R06,Distributor,183281
+C0120,Osaka Food Lab 120,Food & Environmental Testing,530005,Osaka,Japan,T3,34.6993,135.4843,R09,Direct,71794
+C0121,Osaka Food Lab 121,Food & Environmental Testing,530004,Osaka,Japan,T3,34.8125,135.4219,R08,Direct,84552
+C0122,Sydney Food Lab 122,Food & Environmental Testing,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,75126
+C0123,Shanghai Pharma Lab 123,Pharma & Biopharma,200002,Shanghai,China,T2,31.3389,121.507,R06,eCommerce,487093
+C0124,Seoul Academic Lab 124,Academic & Government,040003,Seoul,South Korea,T4,37.5303,127.0197,R12,Distributor,62383
+C0125,Mumbai Pharma Lab 125,Pharma & Biopharma,400001,Mumbai,India,T1,19.0447,73.025,R02,Direct,267295
+C0126,New Delhi Chemical Lab 126,Chemical & Energy,110002,New Delhi,India,T1,28.7366,77.0865,R01,Direct,115788
+C0127,Singapore CRO Lab 127,CRO / CDMO,138003,Singapore,Singapore,T6,1.4937,103.816,R18,Distributor,280595
+C0128,Ho Chi Minh City CRO Lab 128,CRO / CDMO,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R17,Distributor,202999
+C0129,New Delhi Food Lab 129,Food & Environmental Testing,110002,New Delhi,India,T1,28.7366,77.0865,R01,Distributor,62922
+C0130,Taipei Food Lab 130,Food & Environmental Testing,100004,Taipei,Taiwan,T2,24.9484,121.5481,R05,Direct,156502
+C0131,Beijing Academic Lab 131,Academic & Government,100001,Beijing,China,T2,39.7859,116.474,R07,Direct,96222
+C0132,Ho Chi Minh City Clinical Lab 132,Clinical & Diagnostics,70004,Ho Chi Minh City,Vietnam,T6,10.8358,106.569,R17,Distributor,138756
+C0133,Pune Chemical Lab 133,Chemical & Energy,411001,Pune,India,T1,18.4066,73.8586,R03,Direct,75977
+C0134,Auckland Pharma Lab 134,Pharma & Biopharma,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R15,Distributor,548462
+C0135,Ahmedabad CRO Lab 135,CRO / CDMO,380002,Ahmedabad,India,T1,22.9196,72.4247,R01,Direct,263204
+C0136,Hyderabad Pharma Lab 136,Pharma & Biopharma,500004,Hyderabad,India,T1,17.254,78.6321,R01,Direct,341715
+C0137,Hyderabad Clinical Lab 137,Clinical & Diagnostics,500003,Hyderabad,India,T1,17.3274,78.5236,R01,Distributor,71195
+C0138,Mumbai Academic Lab 138,Academic & Government,400005,Mumbai,India,T1,18.9593,72.9353,R01,eCommerce,116173
+C0139,Mumbai Clinical Lab 139,Clinical & Diagnostics,400001,Mumbai,India,T1,19.0447,73.025,R02,Direct,48436
+C0140,Shanghai Chemical Lab 140,Chemical & Energy,200003,Shanghai,China,T2,31.1086,121.4312,R04,Distributor,180740
+C0141,New Delhi Pharma Lab 141,Pharma & Biopharma,110004,New Delhi,India,T1,28.5766,77.1414,R02,Direct,344943
+C0142,Bangkok CRO Lab 142,CRO / CDMO,10204,Bangkok,Thailand,T6,13.777,100.6308,R17,eCommerce,444777
+C0143,Incheon Chemical Lab 143,Chemical & Energy,220003,Incheon,South Korea,T4,37.4146,126.5889,R12,Direct,116441
+C0144,Mumbai Academic Lab 144,Academic & Government,400001,Mumbai,India,T1,19.0447,73.025,R03,Distributor,159519
+C0145,Taipei Chemical Lab 145,Chemical & Energy,100001,Taipei,Taiwan,T2,25.017,121.4855,R05,Direct,136649
+C0146,Shanghai Pharma Lab 146,Pharma & Biopharma,200003,Shanghai,China,T2,31.1086,121.4312,R05,Distributor,270131
+C0147,Sydney Pharma Lab 147,Pharma & Biopharma,2005,Sydney,Australia,T5,-33.8525,151.3248,R14,Direct,357647
+C0148,Shanghai Academic Lab 148,Academic & Government,200002,Shanghai,China,T2,31.3389,121.507,R05,Direct,100318
+C0149,Osaka Chemical Lab 149,Chemical & Energy,530004,Osaka,Japan,T3,34.8125,135.4219,R10,eCommerce,210470
+C0150,Singapore Pharma Lab 150,Pharma & Biopharma,138001,Singapore,Singapore,T6,1.3628,103.8226,R18,Distributor,214542
+C0151,Taipei Pharma Lab 151,Pharma & Biopharma,100001,Taipei,Taiwan,T2,25.017,121.4855,R05,Direct,484218
+C0152,Ho Chi Minh City Pharma Lab 152,Pharma & Biopharma,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R16,Distributor,612926
+C0153,Melbourne Academic Lab 153,Academic & Government,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,eCommerce,143721
+C0154,Beijing Food Lab 154,Food & Environmental Testing,100004,Beijing,China,T2,39.7833,116.3918,R06,eCommerce,51272
+C0155,Melbourne Clinical Lab 155,Clinical & Diagnostics,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,Direct,85391
+C0156,Osaka Academic Lab 156,Academic & Government,530005,Osaka,Japan,T3,34.6993,135.4843,R10,Direct,149025
+C0157,Shenzhen Academic Lab 157,Academic & Government,518005,Shenzhen,China,T2,22.5773,113.9987,R06,Distributor,122536
+C0158,Bangkok CRO Lab 158,CRO / CDMO,10201,Bangkok,Thailand,T6,13.9,100.6391,R16,Distributor,408228
+C0159,Bangkok Chemical Lab 159,Chemical & Energy,10201,Bangkok,Thailand,T6,13.9,100.6391,R16,Distributor,173905
+C0160,Taipei Academic Lab 160,Academic & Government,100003,Taipei,Taiwan,T2,24.9869,121.692,R07,Direct,123329
+C0161,New Delhi Academic Lab 161,Academic & Government,110002,New Delhi,India,T1,28.7366,77.0865,R02,Distributor,161572
+C0162,New Delhi CRO Lab 162,CRO / CDMO,110002,New Delhi,India,T1,28.7366,77.0865,R03,Distributor,355633
+C0163,Bangkok Academic Lab 163,Academic & Government,10205,Bangkok,Thailand,T6,13.889,100.3711,R18,Direct,180283
+C0164,Bengaluru Pharma Lab 164,Pharma & Biopharma,560003,Bengaluru,India,T1,12.85,77.5778,R02,Direct,370590
+C0165,Beijing Chemical Lab 165,Chemical & Energy,100005,Beijing,China,T2,39.7594,116.4509,R06,Direct,219730
+C0166,Kuala Lumpur Food Lab 166,Food & Environmental Testing,50004,Kuala Lumpur,Malaysia,T6,3.2645,101.651,R16,Direct,83104
+C0167,Seoul Pharma Lab 167,Pharma & Biopharma,040002,Seoul,South Korea,T4,37.5309,126.9026,R12,Distributor,431045
+C0168,Ho Chi Minh City CRO Lab 168,CRO / CDMO,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R17,Direct,405798
+C0169,Melbourne Academic Lab 169,Academic & Government,3004,Melbourne,Australia,T5,-37.7244,145.0107,R15,Direct,128355
+C0170,Shenzhen CRO Lab 170,CRO / CDMO,518004,Shenzhen,China,T2,22.4769,113.9584,R07,Direct,239748
+C0171,Beijing Pharma Lab 171,Pharma & Biopharma,100001,Beijing,China,T2,39.7859,116.474,R07,Direct,479060
+C0172,New Delhi CRO Lab 172,CRO / CDMO,110004,New Delhi,India,T1,28.5766,77.1414,R02,Direct,388854
+C0173,Osaka Pharma Lab 173,Pharma & Biopharma,530002,Osaka,Japan,T3,34.5511,135.5329,R10,eCommerce,353150
+C0174,Melbourne Clinical Lab 174,Clinical & Diagnostics,3003,Melbourne,Australia,T5,-37.7674,144.8352,R14,Direct,55707
+C0175,Kuala Lumpur Pharma Lab 175,Pharma & Biopharma,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R18,Distributor,405465
+C0176,Sydney Academic Lab 176,Academic & Government,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,177071
+C0177,Pune Clinical Lab 177,Clinical & Diagnostics,411005,Pune,India,T1,18.6609,73.9425,R01,Direct,138944
+C0178,Bangkok Chemical Lab 178,Chemical & Energy,10205,Bangkok,Thailand,T6,13.889,100.3711,R18,Direct,156750
+C0179,Shanghai Clinical Lab 179,Clinical & Diagnostics,200003,Shanghai,China,T2,31.1086,121.4312,R06,Distributor,113745
+C0180,New Delhi CRO Lab 180,CRO / CDMO,110002,New Delhi,India,T1,28.7366,77.0865,R03,Distributor,173029
+C0181,Osaka Food Lab 181,Food & Environmental Testing,530002,Osaka,Japan,T3,34.5511,135.5329,R11,Distributor,155144
+C0182,Incheon Pharma Lab 182,Pharma & Biopharma,220004,Incheon,South Korea,T4,37.5173,126.676,R12,Direct,218546
+C0183,Taipei Chemical Lab 183,Chemical & Energy,100002,Taipei,Taiwan,T2,25.1478,121.5818,R06,Direct,167462
+C0184,Beijing CRO Lab 184,CRO / CDMO,100001,Beijing,China,T2,39.7859,116.474,R06,eCommerce,193418
+C0185,Seoul Pharma Lab 185,Pharma & Biopharma,040001,Seoul,South Korea,T4,37.4926,127.0316,R12,eCommerce,388650
+C0186,Shenzhen Food Lab 186,Food & Environmental Testing,518002,Shenzhen,China,T2,22.4648,114.0331,R05,Direct,124165
+C0187,Shenzhen Academic Lab 187,Academic & Government,518001,Shenzhen,China,T2,22.559,114.1187,R06,eCommerce,148474
+C0188,Bangkok Food Lab 188,Food & Environmental Testing,10205,Bangkok,Thailand,T6,13.889,100.3711,R17,Distributor,151620
+C0189,Taipei Pharma Lab 189,Pharma & Biopharma,100002,Taipei,Taiwan,T2,25.1478,121.5818,R05,Distributor,541501
+C0190,Shenzhen Academic Lab 190,Academic & Government,518004,Shenzhen,China,T2,22.4769,113.9584,R06,eCommerce,178006
+C0191,Bengaluru Food Lab 191,Food & Environmental Testing,560001,Bengaluru,India,T1,12.9324,77.7252,R03,Distributor,99646
+C0192,Auckland Food Lab 192,Food & Environmental Testing,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R15,Direct,105864
+C0193,Melbourne Pharma Lab 193,Pharma & Biopharma,3003,Melbourne,Australia,T5,-37.7674,144.8352,R14,Direct,635408
+C0194,Seoul Pharma Lab 194,Pharma & Biopharma,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,Direct,271180
+C0195,Taipei Food Lab 195,Food & Environmental Testing,100005,Taipei,Taiwan,T2,25.1382,121.4221,R04,Direct,69134
+C0196,Seoul Pharma Lab 196,Pharma & Biopharma,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,567817
+C0197,Mumbai Chemical Lab 197,Chemical & Energy,400004,Mumbai,India,T1,19.099,72.8456,R03,Distributor,194925
+C0198,Singapore Chemical Lab 198,Chemical & Energy,138005,Singapore,Singapore,T6,1.3935,103.8707,R18,Direct,140440
+C0199,Singapore Food Lab 199,Food & Environmental Testing,138004,Singapore,Singapore,T6,1.3893,103.9084,R17,Distributor,82570
+C0200,Kuala Lumpur Pharma Lab 200,Pharma & Biopharma,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R18,Direct,395528
+C0201,Auckland Pharma Lab 201,Pharma & Biopharma,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R15,Direct,279662
+C0202,New Delhi Clinical Lab 202,Clinical & Diagnostics,110004,New Delhi,India,T1,28.5766,77.1414,R03,Direct,126535
+C0203,Auckland Clinical Lab 203,Clinical & Diagnostics,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R15,Direct,111604
+C0204,Bengaluru Pharma Lab 204,Pharma & Biopharma,560004,Bengaluru,India,T1,12.8629,77.6353,R03,Distributor,274902
+C0205,Melbourne Academic Lab 205,Academic & Government,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,Distributor,82161
+C0206,Tokyo Pharma Lab 206,Pharma & Biopharma,100005,Tokyo,Japan,T3,35.8187,139.6155,R10,Distributor,336407
+C0207,Osaka Academic Lab 207,Academic & Government,530004,Osaka,Japan,T3,34.8125,135.4219,R11,Direct,96915
+C0208,Sydney Chemical Lab 208,Chemical & Energy,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,109383
+C0209,Sydney Clinical Lab 209,Clinical & Diagnostics,2005,Sydney,Australia,T5,-33.8525,151.3248,R15,Direct,83973
+C0210,Ahmedabad Pharma Lab 210,Pharma & Biopharma,380003,Ahmedabad,India,T1,23.1017,72.4796,R01,eCommerce,225624
+C0211,Kuala Lumpur Food Lab 211,Food & Environmental Testing,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R18,Distributor,72197
+C0212,Shenzhen Academic Lab 212,Academic & Government,518002,Shenzhen,China,T2,22.4648,114.0331,R06,Direct,82343
+C0213,Bengaluru Pharma Lab 213,Pharma & Biopharma,560001,Bengaluru,India,T1,12.9324,77.7252,R01,Direct,315418
+C0214,Beijing Academic Lab 214,Academic & Government,100005,Beijing,China,T2,39.7594,116.4509,R05,Distributor,69539
+C0215,Tokyo Clinical Lab 215,Clinical & Diagnostics,100004,Tokyo,Japan,T3,35.7409,139.6491,R08,Direct,78997
+C0216,Mumbai Pharma Lab 216,Pharma & Biopharma,400004,Mumbai,India,T1,19.099,72.8456,R03,Distributor,442133
+C0217,New Delhi Pharma Lab 217,Pharma & Biopharma,110002,New Delhi,India,T1,28.7366,77.0865,R03,Direct,475815
+C0218,Singapore Pharma Lab 218,Pharma & Biopharma,138001,Singapore,Singapore,T6,1.3628,103.8226,R18,Distributor,206905
+C0219,Singapore Chemical Lab 219,Chemical & Energy,138003,Singapore,Singapore,T6,1.4937,103.816,R18,Distributor,212343
+C0220,Beijing Pharma Lab 220,Pharma & Biopharma,100004,Beijing,China,T2,39.7833,116.3918,R05,Direct,380712
+C0221,Auckland Pharma Lab 221,Pharma & Biopharma,1003,Auckland,New Zealand,T5,-36.9327,174.8237,R15,Distributor,480079
+C0222,Ho Chi Minh City Food Lab 222,Food & Environmental Testing,70001,Ho Chi Minh City,Vietnam,T6,10.8713,106.5876,R16,Distributor,96409
+C0223,Ho Chi Minh City Pharma Lab 223,Pharma & Biopharma,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R16,Distributor,379152
+C0224,Singapore Pharma Lab 224,Pharma & Biopharma,138001,Singapore,Singapore,T6,1.3628,103.8226,R16,Distributor,430591
+C0225,Auckland CRO Lab 225,CRO / CDMO,1003,Auckland,New Zealand,T5,-36.9327,174.8237,R14,Direct,306065
+C0226,Osaka Clinical Lab 226,Clinical & Diagnostics,530001,Osaka,Japan,T3,34.7537,135.3944,R11,Distributor,46697
+C0227,Taipei Academic Lab 227,Academic & Government,100005,Taipei,Taiwan,T2,25.1382,121.4221,R07,eCommerce,173292
+C0228,Hyderabad Pharma Lab 228,Pharma & Biopharma,500003,Hyderabad,India,T1,17.3274,78.5236,R02,Distributor,266455
+C0229,Shenzhen Pharma Lab 229,Pharma & Biopharma,518001,Shenzhen,China,T2,22.559,114.1187,R05,eCommerce,371749
+C0230,Osaka Academic Lab 230,Academic & Government,530004,Osaka,Japan,T3,34.8125,135.4219,R09,Direct,135962
+C0231,Hyderabad Chemical Lab 231,Chemical & Energy,500003,Hyderabad,India,T1,17.3274,78.5236,R02,Distributor,196879
+C0232,Shenzhen Food Lab 232,Food & Environmental Testing,518002,Shenzhen,China,T2,22.4648,114.0331,R07,Direct,106189
+C0233,Ho Chi Minh City Pharma Lab 233,Pharma & Biopharma,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,Distributor,515469
+C0234,Melbourne Chemical Lab 234,Chemical & Energy,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,Distributor,86540
+C0235,Singapore CRO Lab 235,CRO / CDMO,138005,Singapore,Singapore,T6,1.3935,103.8707,R16,Distributor,415722
+C0236,Osaka Chemical Lab 236,Chemical & Energy,530003,Osaka,Japan,T3,34.6633,135.3599,R09,eCommerce,164684
+C0237,New Delhi Food Lab 237,Food & Environmental Testing,110002,New Delhi,India,T1,28.7366,77.0865,R01,Distributor,57444
+C0238,Bangkok Chemical Lab 238,Chemical & Energy,10205,Bangkok,Thailand,T6,13.889,100.3711,R17,Distributor,193853
+C0239,Seoul Pharma Lab 239,Pharma & Biopharma,040004,Seoul,South Korea,T4,37.5396,127.0749,R13,Direct,226560
+C0240,Taipei Clinical Lab 240,Clinical & Diagnostics,100004,Taipei,Taiwan,T2,24.9484,121.5481,R07,Direct,137921
+C0241,Ahmedabad Chemical Lab 241,Chemical & Energy,380002,Ahmedabad,India,T1,22.9196,72.4247,R03,Direct,113486
+C0242,Sydney Food Lab 242,Food & Environmental Testing,2004,Sydney,Australia,T5,-33.9418,151.3589,R15,Direct,129011
+C0243,New Delhi Academic Lab 243,Academic & Government,110003,New Delhi,India,T1,28.6163,77.3484,R02,Direct,98197
+C0244,Mumbai Pharma Lab 244,Pharma & Biopharma,400005,Mumbai,India,T1,18.9593,72.9353,R01,Distributor,498718
+C0245,New Delhi Food Lab 245,Food & Environmental Testing,110005,New Delhi,India,T1,28.636,77.3496,R01,Distributor,75815
+C0246,Singapore Academic Lab 246,Academic & Government,138005,Singapore,Singapore,T6,1.3935,103.8707,R18,Distributor,102847
+C0247,New Delhi Pharma Lab 247,Pharma & Biopharma,110003,New Delhi,India,T1,28.6163,77.3484,R03,Distributor,391861
+C0248,Bangkok Clinical Lab 248,Clinical & Diagnostics,10204,Bangkok,Thailand,T6,13.777,100.6308,R17,Direct,116809
+C0249,Auckland CRO Lab 249,CRO / CDMO,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R15,Direct,357451
+C0250,Taipei Clinical Lab 250,Clinical & Diagnostics,100003,Taipei,Taiwan,T2,24.9869,121.692,R04,Distributor,73767
+C0251,Melbourne Chemical Lab 251,Chemical & Energy,3004,Melbourne,Australia,T5,-37.7244,145.0107,R14,Direct,82553
+C0252,Shanghai Food Lab 252,Food & Environmental Testing,200003,Shanghai,China,T2,31.1086,121.4312,R07,Direct,75949
+C0253,Osaka Academic Lab 253,Academic & Government,530003,Osaka,Japan,T3,34.6633,135.3599,R09,eCommerce,64776
+C0254,Seoul Clinical Lab 254,Clinical & Diagnostics,040004,Seoul,South Korea,T4,37.5396,127.0749,R13,Direct,64992
+C0255,Incheon Academic Lab 255,Academic & Government,220003,Incheon,South Korea,T4,37.4146,126.5889,R12,Direct,152941
+C0256,Sydney Pharma Lab 256,Pharma & Biopharma,2004,Sydney,Australia,T5,-33.9418,151.3589,R15,Direct,496169
+C0257,Seoul Clinical Lab 257,Clinical & Diagnostics,040002,Seoul,South Korea,T4,37.5309,126.9026,R12,Distributor,95462
+C0258,Bangkok Chemical Lab 258,Chemical & Energy,10201,Bangkok,Thailand,T6,13.9,100.6391,R17,eCommerce,154747
+C0259,New Delhi Chemical Lab 259,Chemical & Energy,110003,New Delhi,India,T1,28.6163,77.3484,R02,Direct,182816
+C0260,Ho Chi Minh City Clinical Lab 260,Clinical & Diagnostics,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R17,Distributor,69583
+C0261,Beijing Clinical Lab 261,Clinical & Diagnostics,100004,Beijing,China,T2,39.7833,116.3918,R05,Direct,77875
+C0262,Hyderabad Food Lab 262,Food & Environmental Testing,500003,Hyderabad,India,T1,17.3274,78.5236,R01,eCommerce,133950
+C0263,Osaka Food Lab 263,Food & Environmental Testing,530003,Osaka,Japan,T3,34.6633,135.3599,R11,Direct,90167
+C0264,Taipei Pharma Lab 264,Pharma & Biopharma,100001,Taipei,Taiwan,T2,25.017,121.4855,R04,Direct,610437
+C0265,Shanghai Clinical Lab 265,Clinical & Diagnostics,200004,Shanghai,China,T2,31.1776,121.5389,R04,Direct,126442
+C0266,Melbourne Food Lab 266,Food & Environmental Testing,3004,Melbourne,Australia,T5,-37.7244,145.0107,R15,Direct,141301
+C0267,Taipei Academic Lab 267,Academic & Government,100004,Taipei,Taiwan,T2,24.9484,121.5481,R04,Direct,164347
+C0268,New Delhi Pharma Lab 268,Pharma & Biopharma,110005,New Delhi,India,T1,28.636,77.3496,R01,Direct,412121
+C0269,Ho Chi Minh City Food Lab 269,Food & Environmental Testing,70004,Ho Chi Minh City,Vietnam,T6,10.8358,106.569,R18,Direct,118725
+C0270,Shenzhen Pharma Lab 270,Pharma & Biopharma,518004,Shenzhen,China,T2,22.4769,113.9584,R07,Direct,539638
+C0271,New Delhi Chemical Lab 271,Chemical & Energy,110004,New Delhi,India,T1,28.5766,77.1414,R03,eCommerce,139552
+C0272,Mumbai Pharma Lab 272,Pharma & Biopharma,400001,Mumbai,India,T1,19.0447,73.025,R03,Direct,507862
+C0273,Singapore Clinical Lab 273,Clinical & Diagnostics,138004,Singapore,Singapore,T6,1.3893,103.9084,R16,Distributor,130911
+C0274,Bangkok Academic Lab 274,Academic & Government,10201,Bangkok,Thailand,T6,13.9,100.6391,R16,Direct,175785
+C0275,Shanghai Pharma Lab 275,Pharma & Biopharma,200004,Shanghai,China,T2,31.1776,121.5389,R04,Direct,354578
+C0276,Incheon Clinical Lab 276,Clinical & Diagnostics,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Distributor,70451
+C0277,Incheon Clinical Lab 277,Clinical & Diagnostics,220003,Incheon,South Korea,T4,37.4146,126.5889,R12,Direct,143685
+C0278,Taipei Academic Lab 278,Academic & Government,100003,Taipei,Taiwan,T2,24.9869,121.692,R07,eCommerce,186193
+C0279,Bangkok Pharma Lab 279,Pharma & Biopharma,10204,Bangkok,Thailand,T6,13.777,100.6308,R17,Distributor,228352
+C0280,Shanghai CRO Lab 280,CRO / CDMO,200005,Shanghai,China,T2,31.1624,121.4884,R04,Direct,381352
+C0281,Shenzhen Pharma Lab 281,Pharma & Biopharma,518005,Shenzhen,China,T2,22.5773,113.9987,R04,Direct,367035
+C0282,Bangkok Chemical Lab 282,Chemical & Energy,10205,Bangkok,Thailand,T6,13.889,100.3711,R18,Direct,186580
+C0283,Beijing Food Lab 283,Food & Environmental Testing,100001,Beijing,China,T2,39.7859,116.474,R05,Distributor,75098
+C0284,New Delhi Academic Lab 284,Academic & Government,110004,New Delhi,India,T1,28.5766,77.1414,R03,Distributor,66174
+C0285,Bangkok Academic Lab 285,Academic & Government,10203,Bangkok,Thailand,T6,13.8653,100.4451,R18,Distributor,182304
+C0286,Shanghai Clinical Lab 286,Clinical & Diagnostics,200001,Shanghai,China,T2,31.3579,121.5153,R04,Distributor,88967
+C0287,Kuala Lumpur Food Lab 287,Food & Environmental Testing,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R18,Distributor,158976
+C0288,Ahmedabad Pharma Lab 288,Pharma & Biopharma,380002,Ahmedabad,India,T1,22.9196,72.4247,R01,Direct,338743
+C0289,Osaka CRO Lab 289,CRO / CDMO,530003,Osaka,Japan,T3,34.6633,135.3599,R08,Direct,277830
+C0290,Taipei Chemical Lab 290,Chemical & Energy,100005,Taipei,Taiwan,T2,25.1382,121.4221,R07,eCommerce,150153
+C0291,Taipei Pharma Lab 291,Pharma & Biopharma,100002,Taipei,Taiwan,T2,25.1478,121.5818,R07,Direct,421497
+C0292,Osaka Clinical Lab 292,Clinical & Diagnostics,530001,Osaka,Japan,T3,34.7537,135.3944,R09,Direct,50557
+C0293,Tokyo Pharma Lab 293,Pharma & Biopharma,100002,Tokyo,Japan,T3,35.566,139.6413,R11,Distributor,415157
+C0294,Kuala Lumpur Clinical Lab 294,Clinical & Diagnostics,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R18,Distributor,134050
+C0295,Bangkok Pharma Lab 295,Pharma & Biopharma,10201,Bangkok,Thailand,T6,13.9,100.6391,R17,Direct,370144
+C0296,Osaka Pharma Lab 296,Pharma & Biopharma,530002,Osaka,Japan,T3,34.5511,135.5329,R11,Direct,489563
+C0297,Shenzhen Clinical Lab 297,Clinical & Diagnostics,518005,Shenzhen,China,T2,22.5773,113.9987,R06,Direct,106173
+C0298,Sydney Food Lab 298,Food & Environmental Testing,2001,Sydney,Australia,T5,-33.986,151.3374,R14,Direct,79850
+C0299,Shanghai Food Lab 299,Food & Environmental Testing,200002,Shanghai,China,T2,31.3389,121.507,R05,Distributor,94791
+C0300,Incheon Food Lab 300,Food & Environmental Testing,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Direct,130177
+C0301,New Delhi Food Lab 301,Food & Environmental Testing,110003,New Delhi,India,T1,28.6163,77.3484,R02,Distributor,114805
+C0302,Beijing Academic Lab 302,Academic & Government,100005,Beijing,China,T2,39.7594,116.4509,R07,Direct,91042
+C0303,Seoul Academic Lab 303,Academic & Government,040004,Seoul,South Korea,T4,37.5396,127.0749,R13,Direct,106650
+C0304,Kuala Lumpur Food Lab 304,Food & Environmental Testing,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R16,Distributor,72466
+C0305,New Delhi CRO Lab 305,CRO / CDMO,110004,New Delhi,India,T1,28.5766,77.1414,R03,eCommerce,336598
+C0306,Bengaluru Academic Lab 306,Academic & Government,560001,Bengaluru,India,T1,12.9324,77.7252,R01,Direct,68403
+C0307,Bangkok Academic Lab 307,Academic & Government,10203,Bangkok,Thailand,T6,13.8653,100.4451,R16,Direct,137304
+C0308,Ahmedabad Pharma Lab 308,Pharma & Biopharma,380003,Ahmedabad,India,T1,23.1017,72.4796,R03,Direct,309699
+C0309,Shenzhen Pharma Lab 309,Pharma & Biopharma,518001,Shenzhen,China,T2,22.559,114.1187,R04,Direct,227709
+C0310,Taipei Academic Lab 310,Academic & Government,100003,Taipei,Taiwan,T2,24.9869,121.692,R06,Direct,189108
+C0311,Incheon Academic Lab 311,Academic & Government,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,eCommerce,75384
+C0312,Osaka Food Lab 312,Food & Environmental Testing,530002,Osaka,Japan,T3,34.5511,135.5329,R10,Direct,126157
+C0313,Bangkok CRO Lab 313,CRO / CDMO,10203,Bangkok,Thailand,T6,13.8653,100.4451,R18,eCommerce,321885
+C0314,New Delhi Clinical Lab 314,Clinical & Diagnostics,110003,New Delhi,India,T1,28.6163,77.3484,R01,Distributor,139353
+C0315,Taipei Academic Lab 315,Academic & Government,100002,Taipei,Taiwan,T2,25.1478,121.5818,R06,Direct,161142
+C0316,Bangkok Food Lab 316,Food & Environmental Testing,10202,Bangkok,Thailand,T6,13.6326,100.4417,R16,Distributor,138148
+C0317,Kuala Lumpur Pharma Lab 317,Pharma & Biopharma,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R16,Direct,538432
+C0318,Taipei Food Lab 318,Food & Environmental Testing,100001,Taipei,Taiwan,T2,25.017,121.4855,R04,Direct,56979
+C0319,Shanghai Pharma Lab 319,Pharma & Biopharma,200004,Shanghai,China,T2,31.1776,121.5389,R05,Direct,327010
+C0320,Osaka Clinical Lab 320,Clinical & Diagnostics,530004,Osaka,Japan,T3,34.8125,135.4219,R08,Distributor,91424
+C0321,Seoul Chemical Lab 321,Chemical & Energy,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,Distributor,163785
+C0322,Taipei CRO Lab 322,CRO / CDMO,100004,Taipei,Taiwan,T2,24.9484,121.5481,R07,Direct,349427
+C0323,Kuala Lumpur Pharma Lab 323,Pharma & Biopharma,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R16,Distributor,245579
+C0324,Osaka Clinical Lab 324,Clinical & Diagnostics,530003,Osaka,Japan,T3,34.6633,135.3599,R08,Direct,59362
+C0325,Bangkok Academic Lab 325,Academic & Government,10205,Bangkok,Thailand,T6,13.889,100.3711,R18,Direct,159013
+C0326,Mumbai Academic Lab 326,Academic & Government,400004,Mumbai,India,T1,19.099,72.8456,R02,Direct,94177
+C0327,Incheon Clinical Lab 327,Clinical & Diagnostics,220002,Incheon,South Korea,T4,37.3761,126.7733,R12,Direct,59361
+C0328,Singapore Food Lab 328,Food & Environmental Testing,138001,Singapore,Singapore,T6,1.3628,103.8226,R16,Distributor,148740
+C0329,Shenzhen Pharma Lab 329,Pharma & Biopharma,518004,Shenzhen,China,T2,22.4769,113.9584,R07,Direct,526910
+C0330,Ho Chi Minh City Pharma Lab 330,Pharma & Biopharma,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R17,eCommerce,598457
+C0331,Mumbai Clinical Lab 331,Clinical & Diagnostics,400001,Mumbai,India,T1,19.0447,73.025,R03,Direct,54430
+C0332,Shenzhen Food Lab 332,Food & Environmental Testing,518003,Shenzhen,China,T2,22.4509,114.1929,R04,Direct,69355
+C0333,Incheon Pharma Lab 333,Pharma & Biopharma,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Direct,547844
+C0334,Auckland Food Lab 334,Food & Environmental Testing,1001,Auckland,New Zealand,T5,-36.9985,174.6582,R14,Direct,71774
+C0335,Bengaluru Food Lab 335,Food & Environmental Testing,560004,Bengaluru,India,T1,12.8629,77.6353,R01,Distributor,124267
+C0336,Sydney Pharma Lab 336,Pharma & Biopharma,2004,Sydney,Australia,T5,-33.9418,151.3589,R14,Direct,206925
+C0337,Bengaluru Chemical Lab 337,Chemical & Energy,560001,Bengaluru,India,T1,12.9324,77.7252,R03,Direct,177488
+C0338,Bengaluru Pharma Lab 338,Pharma & Biopharma,560004,Bengaluru,India,T1,12.8629,77.6353,R03,eCommerce,576910
+C0339,Shanghai Food Lab 339,Food & Environmental Testing,200002,Shanghai,China,T2,31.3389,121.507,R05,Direct,97275
+C0340,Auckland Clinical Lab 340,Clinical & Diagnostics,1003,Auckland,New Zealand,T5,-36.9327,174.8237,R15,Direct,143060
+C0341,Pune Clinical Lab 341,Clinical & Diagnostics,411003,Pune,India,T1,18.5688,73.8035,R02,Distributor,53922
+C0342,Sydney Clinical Lab 342,Clinical & Diagnostics,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,74905
+C0343,Singapore CRO Lab 343,CRO / CDMO,138003,Singapore,Singapore,T6,1.4937,103.816,R16,Distributor,301378
+C0344,Ho Chi Minh City Academic Lab 344,Academic & Government,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R16,Distributor,137241
+C0345,New Delhi Academic Lab 345,Academic & Government,110005,New Delhi,India,T1,28.636,77.3496,R02,Distributor,175742
+C0346,Bengaluru Clinical Lab 346,Clinical & Diagnostics,560004,Bengaluru,India,T1,12.8629,77.6353,R03,Distributor,53418
+C0347,Seoul Pharma Lab 347,Pharma & Biopharma,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,Direct,628884
+C0348,Pune Clinical Lab 348,Clinical & Diagnostics,411005,Pune,India,T1,18.6609,73.9425,R03,Direct,115628
+C0349,Seoul Clinical Lab 349,Clinical & Diagnostics,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,eCommerce,101838
+C0350,Shenzhen Chemical Lab 350,Chemical & Energy,518004,Shenzhen,China,T2,22.4769,113.9584,R06,eCommerce,186383
+C0351,Bengaluru Food Lab 351,Food & Environmental Testing,560004,Bengaluru,India,T1,12.8629,77.6353,R02,eCommerce,96821
+C0352,Bengaluru Academic Lab 352,Academic & Government,560003,Bengaluru,India,T1,12.85,77.5778,R02,Distributor,80183
+C0353,Shanghai Clinical Lab 353,Clinical & Diagnostics,200005,Shanghai,China,T2,31.1624,121.4884,R05,Direct,91825
+C0354,Taipei Pharma Lab 354,Pharma & Biopharma,100005,Taipei,Taiwan,T2,25.1382,121.4221,R06,eCommerce,617365
+C0355,Shanghai Pharma Lab 355,Pharma & Biopharma,200003,Shanghai,China,T2,31.1086,121.4312,R04,Distributor,592549
+C0356,Mumbai Food Lab 356,Food & Environmental Testing,400001,Mumbai,India,T1,19.0447,73.025,R01,Distributor,145471
+C0357,Sydney Pharma Lab 357,Pharma & Biopharma,2005,Sydney,Australia,T5,-33.8525,151.3248,R15,Direct,286676
+C0358,Ahmedabad Clinical Lab 358,Clinical & Diagnostics,380003,Ahmedabad,India,T1,23.1017,72.4796,R02,Distributor,73516
+C0359,Singapore Chemical Lab 359,Chemical & Energy,138004,Singapore,Singapore,T6,1.3893,103.9084,R17,Distributor,125264
+C0360,Melbourne Pharma Lab 360,Pharma & Biopharma,3003,Melbourne,Australia,T5,-37.7674,144.8352,R15,Direct,422177
+C0361,Shanghai Pharma Lab 361,Pharma & Biopharma,200005,Shanghai,China,T2,31.1624,121.4884,R07,Direct,245850
+C0362,Pune Pharma Lab 362,Pharma & Biopharma,411005,Pune,India,T1,18.6609,73.9425,R03,Direct,408269
+C0363,Bangkok Food Lab 363,Food & Environmental Testing,10201,Bangkok,Thailand,T6,13.9,100.6391,R16,Direct,118297
+C0364,Osaka Pharma Lab 364,Pharma & Biopharma,530002,Osaka,Japan,T3,34.5511,135.5329,R09,eCommerce,603314
+C0365,Kuala Lumpur Pharma Lab 365,Pharma & Biopharma,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R16,eCommerce,563900
+C0366,Taipei Chemical Lab 366,Chemical & Energy,100005,Taipei,Taiwan,T2,25.1382,121.4221,R06,Distributor,156067
+C0367,Kuala Lumpur Academic Lab 367,Academic & Government,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R17,Distributor,93440
+C0368,Ho Chi Minh City Food Lab 368,Food & Environmental Testing,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R17,Distributor,114836
+C0369,Auckland Clinical Lab 369,Clinical & Diagnostics,1003,Auckland,New Zealand,T5,-36.9327,174.8237,R15,Direct,71511
+C0370,Incheon Pharma Lab 370,Pharma & Biopharma,220001,Incheon,South Korea,T4,37.5187,126.8175,R12,Direct,286686
+C0371,Incheon CRO Lab 371,CRO / CDMO,220001,Incheon,South Korea,T4,37.5187,126.8175,R13,Direct,172183
+C0372,Ho Chi Minh City Academic Lab 372,Academic & Government,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R17,Distributor,87647
+C0373,Osaka Chemical Lab 373,Chemical & Energy,530004,Osaka,Japan,T3,34.8125,135.4219,R08,Direct,158659
+C0374,Mumbai Chemical Lab 374,Chemical & Energy,400001,Mumbai,India,T1,19.0447,73.025,R02,Direct,137368
+C0375,Mumbai Pharma Lab 375,Pharma & Biopharma,400004,Mumbai,India,T1,19.099,72.8456,R03,Distributor,272143
+C0376,Ho Chi Minh City Food Lab 376,Food & Environmental Testing,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,eCommerce,101641
+C0377,Tokyo Pharma Lab 377,Pharma & Biopharma,100003,Tokyo,Japan,T3,35.5805,139.6056,R08,eCommerce,619873
+C0378,Incheon Food Lab 378,Food & Environmental Testing,220003,Incheon,South Korea,T4,37.4146,126.5889,R13,Direct,77711
+C0379,Incheon Pharma Lab 379,Pharma & Biopharma,220004,Incheon,South Korea,T4,37.5173,126.676,R13,Direct,538947
+C0380,Sydney Academic Lab 380,Academic & Government,2001,Sydney,Australia,T5,-33.986,151.3374,R15,Direct,79342
+C0381,Shanghai Pharma Lab 381,Pharma & Biopharma,200005,Shanghai,China,T2,31.1624,121.4884,R06,Direct,433026
+C0382,Kuala Lumpur Chemical Lab 382,Chemical & Energy,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R17,Distributor,190495
+C0383,Incheon Academic Lab 383,Academic & Government,220001,Incheon,South Korea,T4,37.5187,126.8175,R13,Direct,156806
+C0384,Auckland Chemical Lab 384,Chemical & Energy,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R15,Direct,157501
+C0385,Seoul Food Lab 385,Food & Environmental Testing,040002,Seoul,South Korea,T4,37.5309,126.9026,R12,Direct,98589
+C0386,Mumbai Food Lab 386,Food & Environmental Testing,400004,Mumbai,India,T1,19.099,72.8456,R02,Distributor,158187
+C0387,Pune Food Lab 387,Food & Environmental Testing,411003,Pune,India,T1,18.5688,73.8035,R01,Distributor,51317
+C0388,Seoul Clinical Lab 388,Clinical & Diagnostics,040002,Seoul,South Korea,T4,37.5309,126.9026,R12,Direct,75600
+C0389,Beijing Pharma Lab 389,Pharma & Biopharma,100001,Beijing,China,T2,39.7859,116.474,R07,Direct,226731
+C0390,Ho Chi Minh City Academic Lab 390,Academic & Government,70004,Ho Chi Minh City,Vietnam,T6,10.8358,106.569,R18,Distributor,73753
+C0391,Ho Chi Minh City Food Lab 391,Food & Environmental Testing,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,Distributor,121053
+C0392,Beijing Pharma Lab 392,Pharma & Biopharma,100001,Beijing,China,T2,39.7859,116.474,R07,Direct,637110
+C0393,Shanghai Pharma Lab 393,Pharma & Biopharma,200001,Shanghai,China,T2,31.3579,121.5153,R06,Distributor,440154
+C0394,Seoul Academic Lab 394,Academic & Government,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,78924
+C0395,Bengaluru Clinical Lab 395,Clinical & Diagnostics,560003,Bengaluru,India,T1,12.85,77.5778,R02,Direct,48071
+C0396,Auckland Academic Lab 396,Academic & Government,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R14,Direct,122241
+C0397,Bangkok Pharma Lab 397,Pharma & Biopharma,10203,Bangkok,Thailand,T6,13.8653,100.4451,R18,Direct,272317
+C0398,Auckland Academic Lab 398,Academic & Government,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R14,eCommerce,144704
+C0399,Bengaluru Academic Lab 399,Academic & Government,560004,Bengaluru,India,T1,12.8629,77.6353,R01,Direct,127683
+C0400,Kuala Lumpur Pharma Lab 400,Pharma & Biopharma,50004,Kuala Lumpur,Malaysia,T6,3.2645,101.651,R17,Distributor,372351
+C0401,Tokyo Chemical Lab 401,Chemical & Energy,100005,Tokyo,Japan,T3,35.8187,139.6155,R10,eCommerce,138911
+C0402,Pune Pharma Lab 402,Pharma & Biopharma,411001,Pune,India,T1,18.4066,73.8586,R03,Direct,533762
+C0403,Shenzhen Food Lab 403,Food & Environmental Testing,518004,Shenzhen,China,T2,22.4769,113.9584,R06,Distributor,110693
+C0404,Ahmedabad CRO Lab 404,CRO / CDMO,380002,Ahmedabad,India,T1,22.9196,72.4247,R02,Distributor,394870
+C0405,Incheon Chemical Lab 405,Chemical & Energy,220002,Incheon,South Korea,T4,37.3761,126.7733,R13,Direct,178589
+C0406,Kuala Lumpur Academic Lab 406,Academic & Government,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R18,Direct,177747
+C0407,Incheon Pharma Lab 407,Pharma & Biopharma,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Distributor,519844
+C0408,Kuala Lumpur CRO Lab 408,CRO / CDMO,50001,Kuala Lumpur,Malaysia,T6,3.0486,101.7567,R17,Distributor,174773
+C0409,Taipei Academic Lab 409,Academic & Government,100004,Taipei,Taiwan,T2,24.9484,121.5481,R06,Direct,97032
+C0410,Auckland Academic Lab 410,Academic & Government,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R14,Direct,185052
+C0411,Bangkok Pharma Lab 411,Pharma & Biopharma,10201,Bangkok,Thailand,T6,13.9,100.6391,R16,Direct,387643
+C0412,Hyderabad Chemical Lab 412,Chemical & Energy,500004,Hyderabad,India,T1,17.254,78.6321,R01,Direct,82694
+C0413,Bengaluru CRO Lab 413,CRO / CDMO,560004,Bengaluru,India,T1,12.8629,77.6353,R02,Direct,303242
+C0414,Auckland Pharma Lab 414,Pharma & Biopharma,1001,Auckland,New Zealand,T5,-36.9985,174.6582,R14,Direct,377685
+C0415,Mumbai CRO Lab 415,CRO / CDMO,400005,Mumbai,India,T1,18.9593,72.9353,R03,Distributor,477513
+C0416,New Delhi Food Lab 416,Food & Environmental Testing,110003,New Delhi,India,T1,28.6163,77.3484,R01,Direct,101406
+C0417,Kuala Lumpur Food Lab 417,Food & Environmental Testing,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R16,Direct,101007
+C0418,Melbourne Pharma Lab 418,Pharma & Biopharma,3004,Melbourne,Australia,T5,-37.7244,145.0107,R15,Direct,482996
+C0419,Taipei Pharma Lab 419,Pharma & Biopharma,100002,Taipei,Taiwan,T2,25.1478,121.5818,R05,Direct,531362
+C0420,Bengaluru CRO Lab 420,CRO / CDMO,560004,Bengaluru,India,T1,12.8629,77.6353,R01,Distributor,158675
+C0421,Bangkok Food Lab 421,Food & Environmental Testing,10204,Bangkok,Thailand,T6,13.777,100.6308,R18,Distributor,90619
+C0422,Taipei Pharma Lab 422,Pharma & Biopharma,100003,Taipei,Taiwan,T2,24.9869,121.692,R06,Direct,294524
+C0423,Seoul Pharma Lab 423,Pharma & Biopharma,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,259292
+C0424,Singapore Food Lab 424,Food & Environmental Testing,138001,Singapore,Singapore,T6,1.3628,103.8226,R17,Distributor,98538
+C0425,Kuala Lumpur Clinical Lab 425,Clinical & Diagnostics,50005,Kuala Lumpur,Malaysia,T6,3.2759,101.6392,R16,Distributor,85960
+C0426,Ahmedabad Academic Lab 426,Academic & Government,380002,Ahmedabad,India,T1,22.9196,72.4247,R01,Distributor,155785
+C0427,Ahmedabad Food Lab 427,Food & Environmental Testing,380002,Ahmedabad,India,T1,22.9196,72.4247,R01,Distributor,90896
+C0428,Kuala Lumpur Academic Lab 428,Academic & Government,50001,Kuala Lumpur,Malaysia,T6,3.0486,101.7567,R18,Direct,94847
+C0429,Seoul Academic Lab 429,Academic & Government,040003,Seoul,South Korea,T4,37.5303,127.0197,R13,Direct,156313
+C0430,Auckland CRO Lab 430,CRO / CDMO,1004,Auckland,New Zealand,T5,-36.8518,174.6636,R15,Direct,294460
+C0431,New Delhi Academic Lab 431,Academic & Government,110002,New Delhi,India,T1,28.7366,77.0865,R03,Direct,65722
+C0432,Bangkok Pharma Lab 432,Pharma & Biopharma,10205,Bangkok,Thailand,T6,13.889,100.3711,R16,Direct,565542
+C0433,Incheon Academic Lab 433,Academic & Government,220001,Incheon,South Korea,T4,37.5187,126.8175,R12,Direct,82342
+C0434,Pune Pharma Lab 434,Pharma & Biopharma,411003,Pune,India,T1,18.5688,73.8035,R03,Direct,635471
+C0435,Singapore CRO Lab 435,CRO / CDMO,138005,Singapore,Singapore,T6,1.3935,103.8707,R16,Distributor,382848
+C0436,Osaka Chemical Lab 436,Chemical & Energy,530001,Osaka,Japan,T3,34.7537,135.3944,R11,Direct,182934
+C0437,Incheon Food Lab 437,Food & Environmental Testing,220003,Incheon,South Korea,T4,37.4146,126.5889,R12,Direct,105448
+C0438,Auckland Food Lab 438,Food & Environmental Testing,1001,Auckland,New Zealand,T5,-36.9985,174.6582,R14,Direct,105643
+C0439,Beijing Pharma Lab 439,Pharma & Biopharma,100005,Beijing,China,T2,39.7594,116.4509,R05,Distributor,636945
+C0440,Shenzhen Pharma Lab 440,Pharma & Biopharma,518005,Shenzhen,China,T2,22.5773,113.9987,R07,Distributor,313414
+C0441,Osaka Pharma Lab 441,Pharma & Biopharma,530001,Osaka,Japan,T3,34.7537,135.3944,R10,Direct,388398
+C0442,Pune Clinical Lab 442,Clinical & Diagnostics,411001,Pune,India,T1,18.4066,73.8586,R02,eCommerce,143128
+C0443,Bangkok Clinical Lab 443,Clinical & Diagnostics,10201,Bangkok,Thailand,T6,13.9,100.6391,R18,Distributor,102328
+C0444,Bengaluru Chemical Lab 444,Chemical & Energy,560005,Bengaluru,India,T1,13.111,77.6897,R02,Direct,109039
+C0445,Ho Chi Minh City Food Lab 445,Food & Environmental Testing,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,Direct,94371
+C0446,Sydney Chemical Lab 446,Chemical & Energy,2005,Sydney,Australia,T5,-33.8525,151.3248,R14,Direct,136105
+C0447,Melbourne Food Lab 447,Food & Environmental Testing,3004,Melbourne,Australia,T5,-37.7244,145.0107,R15,Direct,111377
+C0448,Pune Chemical Lab 448,Chemical & Energy,411005,Pune,India,T1,18.6609,73.9425,R01,Direct,218840
+C0449,Shanghai Clinical Lab 449,Clinical & Diagnostics,200002,Shanghai,China,T2,31.3389,121.507,R05,Direct,126911
+C0450,Osaka Academic Lab 450,Academic & Government,530001,Osaka,Japan,T3,34.7537,135.3944,R09,Distributor,110691
+C0451,Beijing Academic Lab 451,Academic & Government,100002,Beijing,China,T2,39.9665,116.3308,R06,Direct,139587
+C0452,New Delhi Clinical Lab 452,Clinical & Diagnostics,110005,New Delhi,India,T1,28.636,77.3496,R01,Distributor,141537
+C0453,Bangkok Chemical Lab 453,Chemical & Energy,10204,Bangkok,Thailand,T6,13.777,100.6308,R16,Distributor,188736
+C0454,Kuala Lumpur Chemical Lab 454,Chemical & Energy,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R17,Distributor,172244
+C0455,Beijing CRO Lab 455,CRO / CDMO,100005,Beijing,China,T2,39.7594,116.4509,R07,Distributor,378510
+C0456,Auckland Clinical Lab 456,Clinical & Diagnostics,1002,Auckland,New Zealand,T5,-36.8543,174.7445,R14,Direct,88833
+C0457,Singapore Pharma Lab 457,Pharma & Biopharma,138001,Singapore,Singapore,T6,1.3628,103.8226,R18,Direct,566614
+C0458,Hyderabad Food Lab 458,Food & Environmental Testing,500004,Hyderabad,India,T1,17.254,78.6321,R02,Direct,125776
+C0459,New Delhi Pharma Lab 459,Pharma & Biopharma,110004,New Delhi,India,T1,28.5766,77.1414,R02,Direct,617449
+C0460,Incheon CRO Lab 460,CRO / CDMO,220005,Incheon,South Korea,T4,37.5613,126.7627,R12,Direct,472889
+C0461,Bangkok Food Lab 461,Food & Environmental Testing,10202,Bangkok,Thailand,T6,13.6326,100.4417,R18,Distributor,142040
+C0462,Seoul Chemical Lab 462,Chemical & Energy,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,181475
+C0463,Tokyo Food Lab 463,Food & Environmental Testing,100005,Tokyo,Japan,T3,35.8187,139.6155,R11,Direct,55252
+C0464,Osaka Food Lab 464,Food & Environmental Testing,530005,Osaka,Japan,T3,34.6993,135.4843,R08,Direct,142418
+C0465,Melbourne Pharma Lab 465,Pharma & Biopharma,3003,Melbourne,Australia,T5,-37.7674,144.8352,R14,Direct,553689
+C0466,Bangkok Academic Lab 466,Academic & Government,10202,Bangkok,Thailand,T6,13.6326,100.4417,R18,Direct,127643
+C0467,Ho Chi Minh City Food Lab 467,Food & Environmental Testing,70002,Ho Chi Minh City,Vietnam,T6,10.7586,106.5768,R17,Direct,91326
+C0468,Singapore Academic Lab 468,Academic & Government,138001,Singapore,Singapore,T6,1.3628,103.8226,R17,Distributor,64222
+C0469,Ho Chi Minh City Academic Lab 469,Academic & Government,70001,Ho Chi Minh City,Vietnam,T6,10.8713,106.5876,R17,Distributor,129955
+C0470,Seoul Pharma Lab 470,Pharma & Biopharma,040002,Seoul,South Korea,T4,37.5309,126.9026,R13,Direct,236744
+C0471,Bengaluru Clinical Lab 471,Clinical & Diagnostics,560004,Bengaluru,India,T1,12.8629,77.6353,R02,Distributor,141039
+C0472,Kuala Lumpur Pharma Lab 472,Pharma & Biopharma,50003,Kuala Lumpur,Malaysia,T6,3.2884,101.681,R17,Distributor,546798
+C0473,New Delhi Chemical Lab 473,Chemical & Energy,110005,New Delhi,India,T1,28.636,77.3496,R03,Distributor,197878
+C0474,Osaka Food Lab 474,Food & Environmental Testing,530005,Osaka,Japan,T3,34.6993,135.4843,R09,Direct,53171
+C0475,Pune Clinical Lab 475,Clinical & Diagnostics,411005,Pune,India,T1,18.6609,73.9425,R01,Direct,88764
+C0476,Ho Chi Minh City Academic Lab 476,Academic & Government,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R16,Direct,118482
+C0477,Melbourne Food Lab 477,Food & Environmental Testing,3003,Melbourne,Australia,T5,-37.7674,144.8352,R15,Direct,107190
+C0478,Shenzhen Clinical Lab 478,Clinical & Diagnostics,518005,Shenzhen,China,T2,22.5773,113.9987,R04,Distributor,124562
+C0479,Tokyo Pharma Lab 479,Pharma & Biopharma,100004,Tokyo,Japan,T3,35.7409,139.6491,R08,Direct,502426
+C0480,Shanghai Pharma Lab 480,Pharma & Biopharma,200004,Shanghai,China,T2,31.1776,121.5389,R04,Direct,462986
+C0481,New Delhi Academic Lab 481,Academic & Government,110003,New Delhi,India,T1,28.6163,77.3484,R03,Direct,191830
+C0482,Beijing CRO Lab 482,CRO / CDMO,100002,Beijing,China,T2,39.9665,116.3308,R06,Direct,365441
+C0483,Shanghai Food Lab 483,Food & Environmental Testing,200004,Shanghai,China,T2,31.1776,121.5389,R05,Direct,144083
+C0484,Shanghai Chemical Lab 484,Chemical & Energy,200003,Shanghai,China,T2,31.1086,121.4312,R07,eCommerce,169926
+C0485,Taipei CRO Lab 485,CRO / CDMO,100001,Taipei,Taiwan,T2,25.017,121.4855,R07,Distributor,313446
+C0486,Bengaluru Academic Lab 486,Academic & Government,560005,Bengaluru,India,T1,13.111,77.6897,R01,Direct,63824
+C0487,Shenzhen Chemical Lab 487,Chemical & Energy,518002,Shenzhen,China,T2,22.4648,114.0331,R07,Distributor,119933
+C0488,Mumbai Food Lab 488,Food & Environmental Testing,400001,Mumbai,India,T1,19.0447,73.025,R01,Distributor,82586
+C0489,Bengaluru Chemical Lab 489,Chemical & Energy,560004,Bengaluru,India,T1,12.8629,77.6353,R03,Direct,78578
+C0490,Hyderabad Pharma Lab 490,Pharma & Biopharma,500003,Hyderabad,India,T1,17.3274,78.5236,R01,Distributor,368003
+C0491,Shenzhen Clinical Lab 491,Clinical & Diagnostics,518001,Shenzhen,China,T2,22.559,114.1187,R04,Direct,141045
+C0492,Ho Chi Minh City Pharma Lab 492,Pharma & Biopharma,70005,Ho Chi Minh City,Vietnam,T6,10.913,106.7401,R18,Direct,399206
+C0493,Shanghai Pharma Lab 493,Pharma & Biopharma,200002,Shanghai,China,T2,31.3389,121.507,R06,Direct,531225
+C0494,Shanghai Pharma Lab 494,Pharma & Biopharma,200002,Shanghai,China,T2,31.3389,121.507,R05,Direct,215785
+C0495,Shenzhen CRO Lab 495,CRO / CDMO,518003,Shenzhen,China,T2,22.4509,114.1929,R04,Direct,323581
+C0496,Ho Chi Minh City CRO Lab 496,CRO / CDMO,70003,Ho Chi Minh City,Vietnam,T6,10.8791,106.6907,R18,Distributor,309585
+C0497,Tokyo Clinical Lab 497,Clinical & Diagnostics,100002,Tokyo,Japan,T3,35.566,139.6413,R09,Direct,109698
+C0498,Kuala Lumpur Pharma Lab 498,Pharma & Biopharma,50002,Kuala Lumpur,Malaysia,T6,3.1616,101.7706,R18,Distributor,447807
+C0499,Incheon CRO Lab 499,CRO / CDMO,220005,Incheon,South Korea,T4,37.5613,126.7627,R13,Direct,326712
+C0500,Taipei Food Lab 500,Food & Environmental Testing,100002,Taipei,Taiwan,T2,25.1478,121.5818,R04,Distributor,63675

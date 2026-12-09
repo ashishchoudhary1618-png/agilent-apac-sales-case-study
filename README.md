@@ -15,6 +15,7 @@ A sales analytics case study for Agilent Technologies in Asia Pacific. It covers
 | Folder | Contents |
 |---|---|
 | `1_data_generation/` | `Agilent_APAC_All_Data.ipynb` builds the APAC sales dataset (9 tables) and loads it into PostgreSQL |
+| `1_data_generation/data/` | The 9 generated tables as CSV files, to explore the data without running anything |
 | `2_sql/` | `01_add_lead_lost_reason.sql` adds a reason to disqualified leads; `master_view.sql` creates `v_sales_master`, one row per lead (lead → deal → order) |
 | `3_tableau/` | Screenshots of the dashboards |
 | `4_automation/` | `daily_alerts.ipynb` refreshes the view, runs data checks and emails each rep a daily summary and action list |

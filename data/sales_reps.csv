@@ -1,0 +1,19 @@
+rep_id,rep_name,territory_id,annual_quota_usd
+R01,Ananya Rao,T1,2000000
+R02,Vikram Shah,T1,2500000
+R03,Priya Nair,T1,1500000
+R04,Li Wei,T2,1500000
+R05,Zhang Min,T2,1500000
+R06,Chen Yu,T2,2000000
+R07,Lin Mei,T2,2000000
+R08,Kenji Sato,T3,2500000
+R09,Yuki Tanaka,T3,2500000
+R10,Hiro Ito,T3,2500000
+R11,Aiko Mori,T3,2000000
+R12,Min-jun Kim,T4,2000000
+R13,Ji-woo Park,T4,2500000
+R14,Olivia Brown,T5,2500000
+R15,Jack Wilson,T5,2000000
+R16,Nur Aisyah,T6,2500000
+R17,Somchai P.,T6,1500000
+R18,Tran Minh,T6,2000000

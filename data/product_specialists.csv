@@ -1,0 +1,23 @@
+specialist_id,specialist_name,product_line,territory_id
+S01,Specialist 1,Instruments,T1
+S02,Specialist 2,Consumables,T1
+S03,Specialist 3,Services,T1
+S04,Specialist 4,Diagnostics & Genomics,T1
+S05,Specialist 5,Instruments,T2
+S06,Specialist 6,Consumables,T2
+S07,Specialist 7,Services,T2
+S08,Specialist 8,Diagnostics & Genomics,T2
+S09,Specialist 9,Instruments,T3
+S10,Specialist 10,Consumables,T3
+S11,Specialist 11,Services,T3
+S12,Specialist 12,Diagnostics & Genomics,T3
+S13,Specialist 13,Instruments,T4
+S14,Specialist 14,Consumables,T4
+S15,Specialist 15,Services,T4
+S16,Specialist 16,Instruments,T5
+S17,Specialist 17,Consumables,T5
+S18,Specialist 18,Services,T5
+S19,Specialist 19,Diagnostics & Genomics,T5
+S20,Specialist 20,Consumables,T6
+S21,Specialist 21,Services,T6
+S22,Specialist 22,Diagnostics & Genomics,T6
